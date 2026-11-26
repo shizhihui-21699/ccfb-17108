@@ -16,3 +16,12 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# Elixir / Mix
+/_build/
+/deps/
+/cover/
+/doc/
+erl_crash.dump
+*.ez
+binary_lease-*.tar
